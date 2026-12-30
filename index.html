@@ -3,135 +3,86 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07163b">
-  <meta name="description" content="الو اقساط؛ سامانه هوشمند ثبت درخواست تسهیلات، معرفی خدمات و راه‌های ارتباط با شعبه مرکزی در کرج.">
+  <meta name="theme-color" content="#123f9c">
+  <meta name="description" content="راه‌های دسترسی سریع به الو اقساط: ورود به سامانه، وب‌سایت شرکت، تماس با شعبه مرکزی کرج و مسیریابی.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="الو اقساط | مسیری با عمق تازه">
-  <meta property="og:description" content="درخواست آنلاین، معرفی خدمات و راه ارتباط مستقیم با الو اقساط.">
+  <meta property="og:title" content="الو اقساط | راه‌های ارتباطی">
+  <meta property="og:description" content="ورود به سامانه، آشنایی با شرکت، تماس و مسیریابی به شعبه مرکزی الو اقساط.">
   <meta property="og:image" content="public/alo-logo.jpg">
-  <title>الو اقساط | سامانه هوشمند ثبت درخواست تسهیلات</title>
+  <title>الو اقساط | راه‌های ارتباطی</title>
   <link rel="icon" type="image/jpeg" href="public/alo-logo.jpg">
   <link rel="stylesheet" href="./styles.css">
-  <script src="./script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
 
-  <div class="parallax-plane plane-back" id="plane-back" aria-hidden="true">
-    <div class="scene-frame">
-      <div class="scene scene-back" data-scene="0"><img data-plane-src="public/parallax/cover/scene-back.webp" alt=""></div>
-      <div class="scene scene-back" data-scene="1"><img data-plane-src="public/parallax/portal/scene-back.webp" alt=""></div>
-      <div class="scene scene-back" data-scene="2"><img data-plane-src="public/parallax/company/scene-back.webp" alt=""></div>
-      <div class="scene scene-back" data-scene="3"><img data-plane-src="public/parallax/contact/scene-back.webp" alt=""></div>
-    </div>
-  </div>
-  <div class="parallax-plane plane-mid" id="plane-mid" aria-hidden="true">
-    <div class="scene-frame">
-      <div class="scene" data-scene="0"></div>
-      <div class="scene" data-scene="1"><img data-plane-src="public/parallax/portal/subject-mid.webp" alt=""></div>
-      <div class="scene" data-scene="2"><img data-plane-src="public/parallax/company/subject-mid.webp" alt=""></div>
-      <div class="scene" data-scene="3"></div>
-    </div>
-  </div>
-  <div class="parallax-plane plane-near" id="plane-near" aria-hidden="true">
-    <div class="scene-frame">
-      <div class="scene" data-scene="0"><span class="near-sculpture near-cover"></span></div>
-      <div class="scene" data-scene="1"><span class="near-sculpture near-portal"></span></div>
-      <div class="scene" data-scene="2"><span class="near-sculpture near-company"></span></div>
-      <div class="scene" data-scene="3"><span class="near-sculpture near-contact"></span></div>
-    </div>
-  </div>
-  <div class="scene-veil" aria-hidden="true"></div>
-  <div class="ambient-light" aria-hidden="true"></div>
+  <main id="main" class="contact-hub">
+    <header class="brand-header">
+      <img class="brand-logo" src="public/alo-logo.jpg" alt="لوگوی الو اقساط" width="92" height="92">
+      <p class="brand-caption">پیشگامان عصر جدید کالای آرمان</p>
+      <h1>الو اقساط</h1>
+      <p class="intro">برای ورود به سامانه، آشنایی با شرکت یا ارتباط با شعبه، یکی از راه‌های زیر را انتخاب کنید.</p>
+    </header>
 
-  <header class="site-header" id="site-header">
-    <a class="header-brand" href="#top" aria-label="الو اقساط، ابتدای صفحه">
-      <span class="header-logo"><img src="public/alo-logo.jpg" alt="" width="42" height="42"></span>
-      <span><b>الو اقساط</b><small>همراه مسیر شما</small></span>
-    </a>
-    <nav class="main-nav" aria-label="فهرست صفحه">
-      <a href="#request">ثبت درخواست</a>
-      <a href="#services">خدمات شرکت</a>
-      <a href="#contact">تماس</a>
-    </nav>
-    <a class="header-action" href="https://aloportal.ir" target="_blank" rel="noopener noreferrer">ورود به سامانه <span aria-hidden="true">↗</span></a>
-  </header>
-  <div class="story-progress" id="story-progress" aria-hidden="true"><span></span></div>
-
-  <main id="main" class="story-main">
-    <section class="story chapter-cover" id="top" data-chapter="0" aria-labelledby="hero-title">
-      <div class="story-inner cover-layout">
-        <div class="cover-copy">
-          <span class="eyebrow"><i></i> سامانه هوشمند ثبت درخواست تسهیلات</span>
-          <h1 id="hero-title">مسیرت را<br><em>روشن‌تر</em> شروع کن.</h1>
-          <p class="cover-lead">از ثبت درخواست آنلاین تا ارتباط مستقیم با الو اقساط؛ هر مسیر، روشن و دم‌دست.</p>
-          <div class="cover-actions">
-            <a class="button button-gold" href="https://aloportal.ir" target="_blank" rel="noopener noreferrer">شروع ثبت درخواست <span aria-hidden="true">↗</span></a>
-            <a class="quiet-link" href="#request">با مسیر آشنا شو <span aria-hidden="true">↓</span></a>
-          </div>
-          <div class="cover-footnote"><span class="live-dot"></span> برای آغاز درخواست، وارد سامانه رسمی شوید</div>
-        </div>
-        <div class="cover-emblem" aria-label="نشان الو اقساط">
-          <div class="emblem-halo halo-a"></div><div class="emblem-halo halo-b"></div>
-          <div class="logo-sculpture"><img src="public/alo-logo.jpg" alt="لوگوی الو اقساط" width="390" height="390"></div>
-          <span class="emblem-star star-a" aria-hidden="true">✳</span>
-          <span class="emblem-star star-b" aria-hidden="true">✦</span>
-          <span class="emblem-caption">پیشگامان عصر جدید کالای آرمان</span>
-        </div>
-      </div>
-      <a class="scroll-cue" href="#request"><span>برای دیدن مسیر، اسکرول کن</span><i aria-hidden="true">↓</i></a>
-      <span class="chapter-index">۰۱ <b>/</b> ۰۴</span>
+    <section class="destinations" aria-label="وب‌سایت‌ها">
+      <a class="destination destination-primary" href="https://aloportal.ir" target="_blank" rel="noopener noreferrer">
+        <span class="destination-icon" aria-hidden="true">↗</span>
+        <span class="destination-copy">
+          <strong>ورود به سامانه هوشمند</strong>
+          <small>ثبت و پیگیری درخواست تسهیلات</small>
+        </span>
+        <span class="destination-domain" dir="ltr">aloportal.ir</span>
+      </a>
+      <a class="destination destination-secondary" href="https://aa-co.ir" target="_blank" rel="noopener noreferrer">
+        <span class="destination-icon" aria-hidden="true">⌂</span>
+        <span class="destination-copy">
+          <strong>وب‌سایت معرفی شرکت</strong>
+          <small>آشنایی با خدمات الو اقساط</small>
+        </span>
+        <span class="destination-domain" dir="ltr">aa-co.ir</span>
+      </a>
     </section>
 
-    <section class="story chapter chapter-left" id="request" data-chapter="1" aria-labelledby="request-title">
-      <div class="story-inner chapter-inner">
-        <article class="depth-card request-card">
-          <span class="card-orbit" aria-hidden="true"></span>
-          <div class="card-heading"><span class="card-index">۰۱ / شروع آنلاین</span><span class="card-glyph" aria-hidden="true">↗</span></div>
-          <span class="micro-label">درخواست خود را آنلاین ثبت کنید</span>
-          <h2 id="request-title">درخواست تسهیلات؛<br><em>از مسیر هوشمند.</em></h2>
-          <p>برای ثبت و پیگیری درخواست، وارد سامانه‌ی الو اقساط شوید. اطلاعات و مراحل درخواست را در همان سامانه دنبال کنید.</p>
-          <a class="portal-link" href="https://aloportal.ir" target="_blank" rel="noopener noreferrer"><span>ورود به سامانه</span><b dir="ltr">aloportal.ir</b><i aria-hidden="true">↗</i></a>
-        </article>
-        <div class="chapter-side-note"><span class="side-rule"></span><span>آغاز مسیر، فقط یک انتخاب با تو فاصله دارد.</span></div>
+    <section class="contact-section" aria-labelledby="phone-title">
+      <h2 id="phone-title">تماس مستقیم</h2>
+      <div class="phone-list">
+        <a class="phone-link phone-primary" href="tel:+989127654971" aria-label="تماس با شماره اصلی ۰۹۱۲۷۶۵۴۹۷۱">
+          <span class="phone-label">شماره اصلی</span>
+          <b dir="ltr">0912 765 4971</b>
+          <span class="phone-arrow" aria-hidden="true">←</span>
+        </a>
+        <a class="phone-link" href="tel:+989908321799" aria-label="تماس با شماره ۰۹۹۰۸۳۲۱۷۹۹">
+          <span class="phone-label">تماس</span>
+          <b dir="ltr">0990 832 1799</b>
+          <span class="phone-arrow" aria-hidden="true">←</span>
+        </a>
+        <a class="phone-link" href="tel:+989939920995" aria-label="تماس با شماره ۰۹۹۳۹۹۲۰۹۹۵">
+          <span class="phone-label">تماس</span>
+          <b dir="ltr">0993 992 0995</b>
+          <span class="phone-arrow" aria-hidden="true">←</span>
+        </a>
       </div>
-      <span class="chapter-index">۰۲ <b>/</b> ۰۴</span>
     </section>
 
-    <section class="story chapter chapter-right" id="services" data-chapter="2" aria-labelledby="services-title">
-      <div class="story-inner chapter-inner">
-        <article class="depth-card services-card">
-          <div class="card-heading"><span class="card-index">۰۲ / بیشتر بشناسید</span><span class="card-glyph glyph-light" aria-hidden="true">⌂</span></div>
-          <span class="micro-label">آشنایی با مجموعه</span>
-          <h2 id="services-title">خدمات شرکت،<br><em>یکجا و روشن.</em></h2>
-          <p>برای معرفی خدمات و آشنایی بیشتر با شرکت، به وب‌سایت معرفی خدمات سر بزنید.</p>
-          <a class="services-link" href="https://aa-co.ir" target="_blank" rel="noopener noreferrer">دیدن وب‌سایت شرکت <span dir="ltr">aa-co.ir</span><i aria-hidden="true">↗</i></a>
-        </article>
-        <div class="chapter-side-note"><span class="side-rule"></span><span>پیشگامان عصر جدید کالای آرمان</span></div>
+    <section class="visit-card" aria-labelledby="address-title">
+      <div class="visit-copy">
+        <h2 id="address-title">نشانی شعبه مرکزی</h2>
+        <address>کرج، بلوار امام‌زاده حسن، پلاک ۵۲۴</address>
       </div>
-      <span class="chapter-index">۰۳ <b>/</b> ۰۴</span>
+      <a class="map-button" href="https://www.google.com/maps/dir/?api=1&amp;destination=%DA%A9%D8%B1%D8%AC%D8%8C%20%D8%A8%D9%84%D9%88%D8%A7%D8%B1%20%D8%A7%D9%85%D8%A7%D9%85%E2%80%8C%D8%B2%D8%A7%D8%AF%D9%87%20%D8%AD%D8%B3%D9%86%D8%8C%20%D9%BE%D9%84%D8%A7%DA%A9%20524" target="_blank" rel="noopener noreferrer">
+        مسیریابی با Google Maps <span aria-hidden="true">↗</span>
+      </a>
     </section>
 
-    <section class="story chapter chapter-contact" id="contact" data-chapter="3" aria-labelledby="contact-title">
-      <div class="story-inner contact-layout">
-        <div class="contact-copy">
-          <span class="eyebrow"><i></i> الو اقساط، همراه مسیر شما</span>
-          <span class="micro-label">۰۳ / راه‌های ارتباطی</span>
-          <h2 id="contact-title">یک تماس،<br><em>یک قدم نزدیک‌تر.</em></h2>
-          <p class="contact-address"><span aria-hidden="true">⌖</span> کرج، بلوار امام‌زاده حسن، پلاک ۵۲۴</p>
-        </div>
-        <div class="contact-panel">
-          <span class="contact-panel-label">مستقیم با ما در ارتباط باشید</span>
-          <a href="tel:+989127654971" class="phone-row phone-primary"><span>شماره اصلی</span><b dir="ltr">0912 765 4971</b><i aria-hidden="true">↗</i></a>
-          <a href="tel:+989908321799" class="phone-row"><span>تماس</span><b dir="ltr">0990 832 1799</b><i aria-hidden="true">↗</i></a>
-          <a href="tel:+989939920995" class="phone-row"><span>تماس</span><b dir="ltr">0993 992 0995</b><i aria-hidden="true">↗</i></a>
-          <a class="instagram-link" href="https://instagram.com/alo_aghsat.ir" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◎</span> اینستاگرام <b dir="ltr">alo_aghsat.ir</b><i aria-hidden="true">↗</i></a>
-        </div>
-      </div>
-      <footer class="chapter-footer"><a class="footer-brand" href="#top"><img src="public/alo-logo.jpg" alt="" width="34" height="34"><b>الو اقساط</b></a><span>© الو اقساط · مسیر هوشمند ثبت درخواست تسهیلات</span><a href="#top">بازگشت به آغاز ↑</a></footer>
-      <span class="chapter-index">۰۴ <b>/</b> ۰۴</span>
-    </section>
+    <footer class="site-footer">
+      <a class="instagram-link" href="https://instagram.com/alo_aghsat.ir" target="_blank" rel="noopener noreferrer">
+        <span class="instagram-icon" aria-hidden="true">◎</span>
+        <span>اینستاگرام</span>
+        <b dir="ltr">@alo_aghsat.ir</b>
+        <span class="external-arrow" aria-hidden="true">↗</span>
+      </a>
+      <p>الو اقساط · همراه مسیر شما</p>
+    </footer>
   </main>
-  <noscript><p class="noscript-note">برای نمایش بهتر صحنه‌های سه‌بعدی، JavaScript را فعال کنید. همه‌ی مسیرهای تماس در همین صفحه در دسترس هستند.</p></noscript>
 </body>
 </html>
